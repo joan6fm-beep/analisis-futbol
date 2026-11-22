@@ -883,3 +883,117 @@ jornada,equipo,minuto,tipo,jugador,detalle
 6,C.F. Torre Levante 'A',90,gol_contra,LEV TIBEIKIN,J6 · gol encajado ante C.F. Històrics de València 'A' · FFCV
 6,C.F. Històrics de València 'A',90,amarilla,ION CARRASCO CALVILLO,J6 · amarilla · FFCV
 6,C.F. Torre Levante 'A',90,amarilla,Mansur Lucha-A Belda,J6 · amarilla · FFCV
+11,Primer Toque C.F. 'A',8,amarilla,Bilal,J11 · amarilla · FFCV
+11,Primer Toque C.F. 'A',18,amarilla,Chelli,J11 · amarilla · FFCV
+11,Primer Toque C.F. 'A',52,amarilla,Ian,J11 · amarilla · FFCV
+11,Primer Toque C.F. 'A',66,doble_amarilla,Bilal,J11 · doble amarilla (expulsión) · FFCV
+11,Primer Toque C.F. 'A',71,amarilla,Matías,J11 · amarilla · FFCV
+11,Primer Toque C.F. 'A',73,amarilla,Toni,J11 · amarilla · FFCV
+11,Paterna C.F. 'A',11,amarilla,Oscar Rubio Montoro,J11 · amarilla · FFCV
+11,Paterna C.F. 'A',35,amarilla,Jose Leroi Fernandez Guillem,J11 · amarilla · FFCV
+11,Paterna C.F. 'A',41,amarilla,Adrian Jimenez Arranz,J11 · amarilla · FFCV
+11,Primer Toque C.F. 'A',36,gol,Sebas,J11 · gol ante Paterna C.F. 'A' · FFCV
+11,Paterna C.F. 'A',36,gol_contra,Sebas,J11 · gol encajado ante Primer Toque C.F. 'A' · FFCV
+11,Paterna C.F. 'A',2,penalti_gol,Oscar Rubio Montoro,J11 · gol de penalti ante Primer Toque C.F. 'A' · FFCV (icono de penalti en el acta)
+11,Primer Toque C.F. 'A',2,penalti_contra_gol,Oscar Rubio Montoro,J11 · gol de penalti encajado ante Paterna C.F. 'A' · FFCV
+11,Paterna C.F. 'A',19,gol,Jaime Muñoz Giron,J11 · gol ante Primer Toque C.F. 'A' · FFCV
+11,Primer Toque C.F. 'A',19,gol_contra,Jaime Muñoz Giron,J11 · gol encajado ante Paterna C.F. 'A' · FFCV
+11,Paterna C.F. 'A',68,gol,Oscar Rubio Montoro,J11 · gol ante Primer Toque C.F. 'A' · FFCV
+11,Primer Toque C.F. 'A',68,gol_contra,Oscar Rubio Montoro,J11 · gol encajado ante Paterna C.F. 'A' · FFCV
+11,C.D.F. Canet 'A',11,amarilla,Alejandro David Julia Zalvez,J11 · amarilla · FFCV
+11,C.D.F. Canet 'A',47,amarilla,Asier Lozoya Balaguer,J11 · amarilla · FFCV
+11,C.D.F. Canet 'A',90,amarilla,Destiny Souliman Abel,J11 · amarilla · FFCV
+11,C.D.F. Canet 'A',90,roja,Alejandro David Julia Zalvez,J11 · roja · FFCV
+11,Col. Salgui E.D.E. 'A',31,amarilla,Álvaro Llinares Barata,J11 · amarilla · FFCV
+11,Col. Salgui E.D.E. 'A',90,amarilla,Saul Valera Montesinos,J11 · amarilla · FFCV
+11,Col. Salgui E.D.E. 'A',90,amarilla,Álvaro Vela Ferrer,J11 · amarilla · FFCV
+11,Col. Salgui E.D.E. 'A',90,roja,Fabio Aurelio Ruggieri Perez,J11 · roja · FFCV
+11,C.D.F. Canet 'A',43,gol,Alejandro David Julia Zalvez,J11 · gol ante Col. Salgui E.D.E. 'A' · FFCV
+11,Col. Salgui E.D.E. 'A',43,gol_contra,Alejandro David Julia Zalvez,J11 · gol encajado ante C.D.F. Canet 'A' · FFCV
+11,C.D.F. Canet 'A',61,penalti_gol,Silver Del Olmo Romero,J11 · gol de penalti ante Col. Salgui E.D.E. 'A' · FFCV (icono de penalti en el acta)
+11,Col. Salgui E.D.E. 'A',61,penalti_contra_gol,Silver Del Olmo Romero,J11 · gol de penalti encajado ante C.D.F. Canet 'A' · FFCV
+11,Col. Salgui E.D.E. 'A',3,gol,Saul Valera Montesinos,J11 · gol ante C.D.F. Canet 'A' · FFCV
+11,C.D.F. Canet 'A',3,gol_contra,Saul Valera Montesinos,J11 · gol encajado ante Col. Salgui E.D.E. 'A' · FFCV
+11,Col. Salgui E.D.E. 'A',80,gol,Saul Valera Montesinos,J11 · gol ante C.D.F. Canet 'A' · FFCV
+11,C.D.F. Canet 'A',80,gol_contra,Saul Valera Montesinos,J11 · gol encajado ante Col. Salgui E.D.E. 'A' · FFCV
+11,Col. Salgui E.D.E. 'A',90,penalti_gol,Hugo Perez Palacios,J11 · gol de penalti ante C.D.F. Canet 'A' · FFCV (icono de penalti en el acta)
+11,C.D.F. Canet 'A',90,penalti_contra_gol,Hugo Perez Palacios,J11 · gol de penalti encajado ante Col. Salgui E.D.E. 'A' · FFCV
+11,Manises C.F. 'A',66,amarilla,Hugo Albiach Serrano,J11 · amarilla · FFCV
+11,Manises C.F. 'A',90,amarilla,Alejandro Arnedo Villalba,J11 · amarilla · FFCV
+11,Villarreal C.F. 'C',46,amarilla,Nahuel Abadia Garcia,J11 · amarilla · FFCV
+11,Villarreal C.F. 'C',55,amarilla,Hector Garcia Vaca,J11 · amarilla · FFCV
+11,Villarreal C.F. 'C',90,amarilla,Gabriel Duarte Santacruz,J11 · amarilla · FFCV
+11,Manises C.F. 'A',80,gol,Javier Sevillano Aparicio,J11 · gol ante Villarreal C.F. 'C' · FFCV
+11,Villarreal C.F. 'C',80,gol_contra,Javier Sevillano Aparicio,J11 · gol encajado ante Manises C.F. 'A' · FFCV
+11,Manises C.F. 'A',89,gol,David Lopez Garcia,J11 · gol ante Villarreal C.F. 'C' · FFCV
+11,Villarreal C.F. 'C',89,gol_contra,David Lopez Garcia,J11 · gol encajado ante Manises C.F. 'A' · FFCV
+11,Villarreal C.F. 'C',42,gol,David Navarro Cruz,J11 · gol ante Manises C.F. 'A' · FFCV
+11,Manises C.F. 'A',42,gol_contra,David Navarro Cruz,J11 · gol encajado ante Villarreal C.F. 'C' · FFCV
+11,Villarreal C.F. 'C',70,gol,Gabriel Duarte Santacruz,J11 · gol ante Manises C.F. 'A' · FFCV
+11,Manises C.F. 'A',70,gol_contra,Gabriel Duarte Santacruz,J11 · gol encajado ante Villarreal C.F. 'C' · FFCV
+11,Villarreal C.F. 'C',71,gol,Salim Khassanov,J11 · gol ante Manises C.F. 'A' · FFCV
+11,Manises C.F. 'A',71,gol_contra,Salim Khassanov,J11 · gol encajado ante Villarreal C.F. 'C' · FFCV
+11,Villarreal C.F. 'C',90,gol,Salim Khassanov,J11 · gol ante Manises C.F. 'A' · FFCV
+11,Manises C.F. 'A',90,gol_contra,Salim Khassanov,J11 · gol encajado ante Villarreal C.F. 'C' · FFCV
+11,Ath. Massamagrell C.F. 'A',89,amarilla,Pau Marques Jimenez,J11 · amarilla · FFCV
+11,Ath. Massamagrell C.F. 'A',90,amarilla,Marco Antonio Barba Hernandez,J11 · amarilla · FFCV
+11,Patacona C.F. 'B',63,amarilla,Julio Casero Girona,J11 · amarilla · FFCV
+11,Ath. Massamagrell C.F. 'A',5,gol,Albert Carceller Barbera,J11 · gol ante Patacona C.F. 'B' · FFCV
+11,Patacona C.F. 'B',5,gol_contra,Albert Carceller Barbera,J11 · gol encajado ante Ath. Massamagrell C.F. 'A' · FFCV
+11,Patacona C.F. 'B',44,gol,Julio Casero Girona,J11 · gol ante Ath. Massamagrell C.F. 'A' · FFCV
+11,Ath. Massamagrell C.F. 'A',44,gol_contra,Julio Casero Girona,J11 · gol encajado ante Patacona C.F. 'B' · FFCV
+11,Patacona C.F. 'B',68,gol,Julio Casero Girona,J11 · gol ante Ath. Massamagrell C.F. 'A' · FFCV
+11,Ath. Massamagrell C.F. 'A',68,gol_contra,Julio Casero Girona,J11 · gol encajado ante Patacona C.F. 'B' · FFCV
+11,C.F. Torre Levante 'A',35,amarilla,Jorge López Meléndez,J11 · amarilla · FFCV
+11,C.F. Torre Levante 'A',39,amarilla,Mansur Lucha-A Belda,J11 · amarilla · FFCV
+11,C.F. Torre Levante 'A',53,amarilla,Alberto Villalba Uceda,J11 · amarilla · FFCV
+11,C.F. Torre Levante 'A',81,amarilla,Izan Llorens Balaguer,J11 · amarilla · FFCV
+11,C.F. Torre Levante 'A',90,amarilla,Julian Esteban Perez Vergel,J11 · amarilla · FFCV
+11,C.F. Inter San José Valencia 'B',35,amarilla,Pablo Paniagua Sibaute,J11 · amarilla · FFCV
+11,C.F. Inter San José Valencia 'B',41,amarilla,Leo Lozano Sendra,J11 · amarilla · FFCV
+11,C.F. Inter San José Valencia 'B',62,amarilla,Rafael Hernandez Claramunt,J11 · amarilla · FFCV
+11,C.F. Inter San José Valencia 'B',68,amarilla,Aitor Cano Gutierrez,J11 · amarilla · FFCV
+11,C.F. Inter San José Valencia 'B',89,amarilla,Marc Llopes Inarejos,J11 · amarilla · FFCV
+11,C.F. Inter San José Valencia 'B',89,amarilla,Lucas Campos Lopez,J11 · amarilla · FFCV
+11,C.F. Torre Levante 'A',26,gol,Neizan Mené Contreras,J11 · gol ante C.F. Inter San José Valencia 'B' · FFCV
+11,C.F. Inter San José Valencia 'B',26,gol_contra,Neizan Mené Contreras,J11 · gol encajado ante C.F. Torre Levante 'A' · FFCV
+11,C.F. Inter San José Valencia 'B',45,gol,Hugo Castillo Garcia,J11 · gol ante C.F. Torre Levante 'A' · FFCV
+11,C.F. Torre Levante 'A',45,gol_contra,Hugo Castillo Garcia,J11 · gol encajado ante C.F. Inter San José Valencia 'B' · FFCV
+11,C.D. Acero 'A',23,amarilla,Aaron Madrid Garcia,J11 · amarilla · FFCV
+11,C.D. Acero 'A',68,amarilla,Jorge Fores Biosca,J11 · amarilla · FFCV
+11,C.D. Acero 'A',68,amarilla,Alejandro De Haro Rodriguez,J11 · amarilla · FFCV
+11,C.F. At. Burriana - Salesianos 'A',37,amarilla,Victor Mesado Vicente,J11 · amarilla · FFCV
+11,C.F. At. Burriana - Salesianos 'A',49,amarilla,Mario Casino Esteve,J11 · amarilla · FFCV
+11,C.D. Acero 'A',50,gol,Carlos Bracho Trujillo,J11 · gol ante C.F. At. Burriana - Salesianos 'A' · FFCV
+11,C.F. At. Burriana - Salesianos 'A',50,gol_contra,Carlos Bracho Trujillo,J11 · gol encajado ante C.D. Acero 'A' · FFCV
+11,C.D. Acero 'A',80,gol,Noah Caballero Parrizas,J11 · gol ante C.F. At. Burriana - Salesianos 'A' · FFCV
+11,C.F. At. Burriana - Salesianos 'A',80,gol_contra,Noah Caballero Parrizas,J11 · gol encajado ante C.D. Acero 'A' · FFCV
+11,C.F. At. Burriana - Salesianos 'A',13,gol,Guillem Gimenez Llopis,J11 · gol ante C.D. Acero 'A' · FFCV
+11,C.D. Acero 'A',13,gol_contra,Guillem Gimenez Llopis,J11 · gol encajado ante C.F. At. Burriana - Salesianos 'A' · FFCV
+11,C.F. At. Burriana - Salesianos 'A',20,gol,Pablo Cabrera Gilabert,J11 · gol ante C.D. Acero 'A' · FFCV
+11,C.D. Acero 'A',20,gol_contra,Pablo Cabrera Gilabert,J11 · gol encajado ante C.F. At. Burriana - Salesianos 'A' · FFCV
+11,C.F. At. Burriana - Salesianos 'A',68,gol,David Rubert Morano,J11 · gol ante C.D. Acero 'A' · FFCV
+11,C.D. Acero 'A',68,gol_contra,David Rubert Morano,J11 · gol encajado ante C.F. At. Burriana - Salesianos 'A' · FFCV
+11,C.F. At. Burriana - Salesianos 'A',78,penalti_gol,Jorge Agustina Llopis,J11 · gol de penalti ante C.D. Acero 'A' · FFCV (icono de penalti en el acta)
+11,C.D. Acero 'A',78,penalti_contra_gol,Jorge Agustina Llopis,J11 · gol de penalti encajado ante C.F. At. Burriana - Salesianos 'A' · FFCV
+11,C.F. Cracks 'A',61,amarilla,Angel Chulia Izquierdo,J11 · amarilla · FFCV
+11,C.F. Cracks 'A',86,amarilla,Carlos Amores Kotlewski,J11 · amarilla · FFCV
+11,Bétera C.F. 'A',87,gol,Marc Lozano Rodrigo,J11 · gol ante C.F. Cracks 'A' · FFCV
+11,C.F. Cracks 'A',87,gol_contra,Marc Lozano Rodrigo,J11 · gol encajado ante Bétera C.F. 'A' · FFCV
+11,Bétera C.F. 'A',48,gol,G.P.,J11 · gol en propia rival: Alvaro Alfonso Bueso (C.F. Cracks 'A') · FFCV
+11,C.F. Cracks 'A',48,gol_contra,Alvaro Alfonso Bueso,J11 · gol en propia · FFCV
+11,C.F. Cracks 'A',56,penalti_gol,Savelii Syniato,J11 · gol de penalti ante Bétera C.F. 'A' · FFCV (icono de penalti en el acta)
+11,Bétera C.F. 'A',56,penalti_contra_gol,Savelii Syniato,J11 · gol de penalti encajado ante C.F. Cracks 'A' · FFCV
+11,C.F. Cracks 'A',76,gol,Daniel Saez Barber,J11 · gol ante Bétera C.F. 'A' · FFCV
+11,Bétera C.F. 'A',76,gol_contra,Daniel Saez Barber,J11 · gol encajado ante C.F. Cracks 'A' · FFCV
+11,Alboraya U.D. 'B',77,amarilla,Pablo Aguilar Año,J11 · amarilla · FFCV
+11,Alboraya U.D. 'B',80,amarilla,Marc Besalduch Lopez,J11 · amarilla · FFCV
+11,C.F. Històrics de València 'A',59,amarilla,MARCOS GIMENEZ AMARO,J11 · amarilla · FFCV
+11,C.F. Històrics de València 'A',69,amarilla,DANIEL NIETO VALERO,J11 · amarilla · FFCV
+11,C.F. Històrics de València 'A',90,roja,ION CARRASCO CALVILLO,J11 · roja · FFCV
+11,Alboraya U.D. 'B',34,gol,He Xie,J11 · gol ante C.F. Històrics de València 'A' · FFCV
+11,C.F. Històrics de València 'A',34,gol_contra,He Xie,J11 · gol encajado ante Alboraya U.D. 'B' · FFCV
+11,C.F. Històrics de València 'A',23,gol,LEV TIBEIKIN,J11 · gol ante Alboraya U.D. 'B' · FFCV
+11,Alboraya U.D. 'B',23,gol_contra,LEV TIBEIKIN,J11 · gol encajado ante C.F. Històrics de València 'A' · FFCV
+11,C.F. Històrics de València 'A',54,gol,MARCOS GIMENEZ AMARO,J11 · gol ante Alboraya U.D. 'B' · FFCV
+11,Alboraya U.D. 'B',54,gol_contra,MARCOS GIMENEZ AMARO,J11 · gol encajado ante C.F. Històrics de València 'A' · FFCV

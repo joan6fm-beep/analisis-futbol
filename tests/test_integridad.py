@@ -273,13 +273,19 @@ def test_datos_liga():
     t, pend = A.keeper_stats(mn, al, ev)
     tot = int(ev.tipo.isin(["gol_contra", "penalti_contra_gol"]).sum())
     check(int(t.gc.sum()) + len(pend) == tot, f"Porteros: {int(t.gc.sum())} goles atribuidos + {len(pend)} pendientes = {tot} encajados")
-    jordi = t[(t.equipo == A.TEAM) & (t.jugador == "Jordi")]
+    t8, _ = A.keeper_stats(mn, al, ev, jmax=8)
+    jordi = t8[(t8.equipo == A.TEAM) & (t8.jugador == "Jordi")]
     _j8 = ev[(ev.jornada == 8) & (ev.equipo == A.TEAM) & ev.tipo.eq("gol_contra")]
     t7, _ = A.keeper_stats(mn, al, ev, jmax=7)
     j7 = t7[(t7.equipo == A.TEAM) & (t7.jugador == "Jordi")]
     check(len(jordi) == 1 and len(j7) == 1 and int(jordi.pj.iloc[0]) == int(j7.pj.iloc[0]) + 1
           and int(jordi.gc.iloc[0]) == int(j7.gc.iloc[0]) + len(_j8) == 7,
           f"Jordi: J8 suma 1 partido y {len(_j8)} goles encajados (total {jordi[['pj', 'gc']].values.tolist()})")
+    # J11: Jordi titular los 90' ante Paterna (3 encajados, uno de penalti) → total de temporada 5 PJ y 10 GC
+    jordi_t = t[(t.equipo == A.TEAM) & (t.jugador == "Jordi")]
+    _j11 = ev[(ev.jornada == 11) & (ev.equipo == A.TEAM) & ev.tipo.isin(["gol_contra", "penalti_contra_gol"])]
+    check(len(jordi_t) == 1 and len(_j11) == 3 and jordi_t[["pj", "gc"]].values.tolist() == [[5, 10]],
+          f"Jordi: J11 suma 3 encajados (total {jordi_t[['pj', 'gc']].values.tolist()})")
     # Clasificación = resultados oficiales en todas las jornadas con puntos registrados
     p = part.dropna(subset=["goles_local"]); mism = []
     for j in sorted(cl.dropna(subset=["puntos"]).jornada.unique()):
@@ -324,6 +330,25 @@ def test_datos_liga():
     gc10 = ev[(ev.jornada == 10) & (ev.equipo == A.TEAM) & (ev.tipo == "gol_contra")]
     check(g10.jugador.tolist() == ["Núñez"] and int(g10.minuto.iloc[0]) == 15 and len(gc10) == 3,
           f"J10: Villarreal C 3–1 Primer Toque, gol de Núñez 15' ({g10.jugador.tolist()}, {len(gc10)} encajados)")
+    # J11 (vídeo FFCV 22/11/2026): completa, sin duplicados, goles = resultado, 11 titulares, clasificación
+    m11 = mn[mn.jornada == 11]
+    check(not (_dup.jornada == 11).any() and not [b for b in bad if b.startswith("J11")], "J11: un registro por jugador y goles = resultado")
+    check(len(m11) and (m11.groupby("equipo").titular.sum() == 11).all() and m11.minutos.between(0, 90).all()
+          and len(al[al.jornada == 11]) == 176, "J11: 11 titulares por equipo y minutos entre 0 y 90")
+    p11, e11, miss11 = A.jornada_status(part, 11)
+    check(p11 == 8 and e11 == 8 and not miss11 and len(cl[cl.jornada == 11]) == 16, f"J11 completa: {p11}/{e11} partidos y clasificación de 16")
+    g11 = ev[(ev.jornada == 11) & (ev.equipo == A.TEAM) & (ev.tipo == "gol")]
+    gc11 = ev[(ev.jornada == 11) & (ev.equipo == A.TEAM) & ev.tipo.isin(["gol_contra", "penalti_contra_gol"])]
+    check(g11.jugador.tolist() == ["Sebas"] and int(g11.minuto.iloc[0]) == 36 and len(gc11) == 3,
+          f"J11: Primer Toque 1–3 Paterna, gol de Sebas 36' ({g11.jugador.tolist()}, {len(gc11)} encajados)")
+    # J11: penaltis con icono de penalti en el acta, cada uno emparejado con su encajado (sin duplicar goles)
+    pf11 = ev[(ev.jornada == 11) & (ev.tipo == "penalti_gol")]
+    pc11 = ev[(ev.jornada == 11) & (ev.tipo == "penalti_contra_gol")]
+    exp11 = {("Paterna C.F. 'A'", 2), ("C.D.F. Canet 'A'", 61), ("Col. Salgui E.D.E. 'A'", 90),
+             ("C.F. At. Burriana - Salesianos 'A'", 78), ("C.F. Cracks 'A'", 56)}
+    check(set(zip(pf11.equipo, pf11.minuto.astype(int))) == exp11 and len(pf11) == 5 and len(pc11) == 5
+          and set(zip(pf11.jugador, pf11.minuto.astype(int))) == set(zip(pc11.jugador, pc11.minuto.astype(int))),
+          f"J11: 5 penaltis marcados emparejados con su encajado ({len(pf11)} a favor, {len(pc11)} en contra)")
     # Nada perdido: todas las filas de la versión base siguen presentes
     root = APP_DIR.parent
     lost = []

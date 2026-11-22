@@ -8,7 +8,7 @@ Antes de publicar: `python futbol_streamlit/validar_datos.py` y `python tests/sm
 ## Hecho
 - Sistema de diseño oscuro (`ui_theme.py`), Plotly, portada con fotos completas.
 - Equipo 360: tres niveles (resumen del partido, áreas, análisis avanzado) + temporada; datos Veo J2/J3/J5/J7.
-- Rivales y Resumen de liga con J10 completa (8 de 8 partidos, 14-15/11, vídeo FFCV del 17/11); J8 y J9 completas;
+- Rivales y Resumen de liga con J11 completa (8 de 8 partidos, 21-22/11, vídeo FFCV del 22/11); J8–J10 completas;
   porteros con atribución de goles por minutos.
 - **Infantil D** (bloque completo, noviembre 2026):
   - Navegación propia: Inicio · Muro · Calendario · Resultados · Minutos · Seguimiento.
@@ -65,6 +65,12 @@ Antes de publicar: `python futbol_streamlit/validar_datos.py` y `python tests/sm
   Històrics 2–1 Torre Levante (11/11). Pendiente Burriana–Massamagrell (18/11, 20:00): ambos con 1 PJ menos.
   Clasificaciones J6–J10 recalculadas con los resultados (J6–J7 sustituyen a las de la versión base; prueba ajustada con permiso).
   Tarjeta «J. A» (Manises, 48') sin jugador identificable: no registrada.
+- J11 Juvenil A (vídeo FFCV 22/11): Primer Toque 1–3 Paterna (Sebas 36'; dorsal 28 = Eli), Canet 2–3 Salgui,
+  Manises 2–4 Villarreal C, Massamagrell 1–2 Patacona B, Torre Levante 1–1 Inter SJ B, Acero 2–4 Burriana,
+  Bétera 2–2 Cracks (48' gol en propia de A. Alfonso), Alboraya B 1–2 Històrics. Penaltis (icono de penalti, todos marcados):
+  O. Rubio 2' (Paterna), S. Del Olmo 61' (Canet), H. Perez 90' (Salgui), J. Agustina 78' (Burriana), S. Syniato 56' (Cracks).
+  Tarjetas a técnicos (F. Ramon, J. Bellido, E. Altemir, «J. A», I. Laguia) no registradas. Burriana–Massamagrell (J6) sigue
+  pendiente en los datos (no aparece en el vídeo). Sin enlaces de vídeo de J11 todavía.
 - J10 Juvenil A: Villarreal C 3–1 Primer Toque (gol de Núñez 15'). Dorsal 28 del Primer Toque en J10 = «Eli» (indicado por
   el usuario); «Pau» conserva también el 28 en jornadas anteriores. Si Pau vuelve a jugar, revisar su dorsal.
   Gol de M. Garcia (Patacona 90') de penalti (confirmado por el usuario). Minuto 999 en el acta: roja de L. Cubells (Salgui),
