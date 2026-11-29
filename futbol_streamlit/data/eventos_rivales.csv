@@ -997,3 +997,87 @@ jornada,equipo,minuto,tipo,jugador,detalle
 11,Alboraya U.D. 'B',23,gol_contra,LEV TIBEIKIN,J11 · gol encajado ante C.F. Històrics de València 'A' · FFCV
 11,C.F. Històrics de València 'A',54,gol,MARCOS GIMENEZ AMARO,J11 · gol ante Alboraya U.D. 'B' · FFCV
 11,Alboraya U.D. 'B',54,gol_contra,MARCOS GIMENEZ AMARO,J11 · gol encajado ante C.F. Històrics de València 'A' · FFCV
+12,Villarreal C.F. 'C',5,gol,Salim Khassanov,J12 · gol ante C.D.F. Canet 'A' · FFCV
+12,C.D.F. Canet 'A',5,gol_contra,Salim Khassanov,J12 · gol encajado ante Villarreal C.F. 'C' · FFCV
+12,Villarreal C.F. 'C',19,gol,Franklin Chinedu Okolie Okolie,J12 · gol ante C.D.F. Canet 'A' · FFCV
+12,C.D.F. Canet 'A',19,gol_contra,Franklin Chinedu Okolie Okolie,J12 · gol encajado ante Villarreal C.F. 'C' · FFCV
+12,Villarreal C.F. 'C',65,gol,Hugo Zoroa Domingo,J12 · gol ante C.D.F. Canet 'A' · FFCV
+12,C.D.F. Canet 'A',65,gol_contra,Hugo Zoroa Domingo,J12 · gol encajado ante Villarreal C.F. 'C' · FFCV
+12,Villarreal C.F. 'C',90,gol,David Navarro Cruz,J12 · gol ante C.D.F. Canet 'A' · FFCV
+12,C.D.F. Canet 'A',90,gol_contra,David Navarro Cruz,J12 · gol encajado ante Villarreal C.F. 'C' · FFCV
+12,Col. Salgui E.D.E. 'A',45,gol,Álvaro Gomez Pastrana Ivars,J12 · gol ante Alboraya U.D. 'B' · FFCV
+12,Alboraya U.D. 'B',45,gol_contra,Álvaro Gomez Pastrana Ivars,J12 · gol encajado ante Col. Salgui E.D.E. 'A' · FFCV
+12,Col. Salgui E.D.E. 'A',54,gol,Hugo Perez Palacios,J12 · gol ante Alboraya U.D. 'B' · FFCV
+12,Alboraya U.D. 'B',54,gol_contra,Hugo Perez Palacios,J12 · gol encajado ante Col. Salgui E.D.E. 'A' · FFCV
+12,Col. Salgui E.D.E. 'A',59,gol,Saul Valera Montesinos,J12 · gol ante Alboraya U.D. 'B' · FFCV
+12,Alboraya U.D. 'B',59,gol_contra,Saul Valera Montesinos,J12 · gol encajado ante Col. Salgui E.D.E. 'A' · FFCV
+12,Alboraya U.D. 'B',71,gol,Luis Carlos Montilla Perez,J12 · gol ante Col. Salgui E.D.E. 'A' · FFCV
+12,Col. Salgui E.D.E. 'A',71,gol_contra,Luis Carlos Montilla Perez,J12 · gol encajado ante Alboraya U.D. 'B' · FFCV
+12,Bétera C.F. 'A',33,gol,Iker Argandoña Roch,J12 · gol ante C.F. At. Burriana - Salesianos 'A' · FFCV
+12,C.F. At. Burriana - Salesianos 'A',33,gol_contra,Iker Argandoña Roch,J12 · gol encajado ante Bétera C.F. 'A' · FFCV
+12,Bétera C.F. 'A',64,gol,Alberto Guil Sierra,J12 · gol ante C.F. At. Burriana - Salesianos 'A' · FFCV
+12,C.F. At. Burriana - Salesianos 'A',64,gol_contra,Alberto Guil Sierra,J12 · gol encajado ante Bétera C.F. 'A' · FFCV
+12,Bétera C.F. 'A',75,gol,Iker Argandoña Roch,J12 · gol ante C.F. At. Burriana - Salesianos 'A' · FFCV
+12,C.F. At. Burriana - Salesianos 'A',75,gol_contra,Iker Argandoña Roch,J12 · gol encajado ante Bétera C.F. 'A' · FFCV
+12,Ath. Massamagrell C.F. 'A',52,gol,Guillem Uso Alcover,J12 · gol ante C.F. Inter San José Valencia 'B' · FFCV
+12,C.F. Inter San José Valencia 'B',52,gol_contra,Guillem Uso Alcover,J12 · gol encajado ante Ath. Massamagrell C.F. 'A' · FFCV
+12,C.F. Inter San José Valencia 'B',56,gol,Alejandro Urbina Rubio,J12 · gol ante Ath. Massamagrell C.F. 'A' · FFCV
+12,Ath. Massamagrell C.F. 'A',56,gol_contra,Alejandro Urbina Rubio,J12 · gol encajado ante C.F. Inter San José Valencia 'B' · FFCV
+12,Ath. Massamagrell C.F. 'A',83,gol,Guillem Uso Alcover,J12 · gol ante C.F. Inter San José Valencia 'B' · FFCV
+12,C.F. Inter San José Valencia 'B',83,gol_contra,Guillem Uso Alcover,J12 · gol encajado ante Ath. Massamagrell C.F. 'A' · FFCV
+12,C.F. Cracks 'A',17,gol,Savelii Syniato,J12 · gol ante C.F. Torre Levante 'A' · FFCV
+12,C.F. Torre Levante 'A',17,gol_contra,Savelii Syniato,J12 · gol encajado ante C.F. Cracks 'A' · FFCV
+12,C.F. Cracks 'A',20,gol,Zander Delano Grant,J12 · gol ante C.F. Torre Levante 'A' · FFCV
+12,C.F. Torre Levante 'A',20,gol_contra,Zander Delano Grant,J12 · gol encajado ante C.F. Cracks 'A' · FFCV
+12,C.F. Torre Levante 'A',34,gol,Neizan Mené Contreras,J12 · gol ante C.F. Cracks 'A' · FFCV
+12,C.F. Cracks 'A',34,gol_contra,Neizan Mené Contreras,J12 · gol encajado ante C.F. Torre Levante 'A' · FFCV
+12,C.F. Torre Levante 'A',70,gol,Víctor Montijano Gadea,J12 · gol ante C.F. Cracks 'A' · FFCV
+12,C.F. Cracks 'A',70,gol_contra,Víctor Montijano Gadea,J12 · gol encajado ante C.F. Torre Levante 'A' · FFCV
+12,C.D. Acero 'A',28,gol,Jorge Lopez Vila,J12 · gol ante C.F. Històrics de València 'A' · FFCV
+12,C.F. Històrics de València 'A',28,gol_contra,Jorge Lopez Vila,J12 · gol encajado ante C.D. Acero 'A' · FFCV
+12,C.D. Acero 'A',89,gol,Ibrahim Zahidi Harfouch,J12 · gol ante C.F. Històrics de València 'A' · FFCV
+12,C.F. Històrics de València 'A',89,gol_contra,Ibrahim Zahidi Harfouch,J12 · gol encajado ante C.D. Acero 'A' · FFCV
+12,C.D. Acero 'A',90,gol,Alejandro De Haro Rodriguez,J12 · gol ante C.F. Històrics de València 'A' · FFCV
+12,C.F. Històrics de València 'A',90,gol_contra,Alejandro De Haro Rodriguez,J12 · gol encajado ante C.D. Acero 'A' · FFCV
+12,Patacona C.F. 'B',30,gol,Julio Casero Girona,J12 · gol ante Primer Toque C.F. 'A' · FFCV
+12,Primer Toque C.F. 'A',30,gol_contra,Julio Casero Girona,J12 · gol encajado ante Patacona C.F. 'B' · FFCV
+12,Patacona C.F. 'B',41,penalti_gol,Dennys Garcia Lopez,J12 · gol de penalti ante Primer Toque C.F. 'A' · FFCV (icono de penalti en el acta)
+12,Primer Toque C.F. 'A',41,penalti_contra_gol,Dennys Garcia Lopez,J12 · gol de penalti encajado ante Patacona C.F. 'B' · FFCV
+12,Patacona C.F. 'B',44,gol,Julio Casero Girona,J12 · gol ante Primer Toque C.F. 'A' · FFCV
+12,Primer Toque C.F. 'A',44,gol_contra,Julio Casero Girona,J12 · gol encajado ante Patacona C.F. 'B' · FFCV
+12,Patacona C.F. 'B',77,gol,Daniel Cano Navarro,J12 · gol ante Primer Toque C.F. 'A' · FFCV
+12,Primer Toque C.F. 'A',77,gol_contra,Daniel Cano Navarro,J12 · gol encajado ante Patacona C.F. 'B' · FFCV
+12,Primer Toque C.F. 'A',83,gol,Mois,J12 · gol ante Patacona C.F. 'B' · FFCV
+12,Patacona C.F. 'B',83,gol_contra,Mois,J12 · gol encajado ante Primer Toque C.F. 'A' · FFCV
+12,Primer Toque C.F. 'A',89,gol,Mois,J12 · gol ante Patacona C.F. 'B' · FFCV
+12,Patacona C.F. 'B',89,gol_contra,Mois,J12 · gol encajado ante Primer Toque C.F. 'A' · FFCV
+12,Bétera C.F. 'A',38,amarilla,Marc Bosch Campos,J12 · amarilla · FFCV
+12,C.F. At. Burriana - Salesianos 'A',45,amarilla,Matteo Morra Climent,J12 · amarilla · FFCV
+12,C.F. At. Burriana - Salesianos 'A',73,amarilla,Wladislaw Zbrozhek,J12 · amarilla · FFCV
+12,Bétera C.F. 'A',78,amarilla,Hugo Alabau Rodrigo,J12 · amarilla · FFCV
+12,Bétera C.F. 'A',79,amarilla,David Aparisi Martinez,J12 · amarilla · FFCV
+12,C.F. At. Burriana - Salesianos 'A',82,amarilla,Jorge Agustina Llopis,J12 · amarilla · FFCV
+12,Ath. Massamagrell C.F. 'A',86,amarilla,Santiago Peco Ortiz,J12 · amarilla · FFCV
+12,C.F. Torre Levante 'A',23,amarilla,Hector Martinez Collado,J12 · amarilla · FFCV
+12,C.F. Cracks 'A',27,amarilla,Savelii Syniato,J12 · amarilla · FFCV
+12,C.F. Cracks 'A',27,amarilla,Rodrigo Gijon Martinez,J12 · amarilla · FFCV
+12,C.F. Torre Levante 'A',29,amarilla,Andreu Gallardo Salavert,J12 · amarilla · FFCV
+12,C.F. Cracks 'A',71,amarilla,Dario Ruiz Garcia,J12 · amarilla · FFCV
+12,C.F. Torre Levante 'A',83,amarilla,Yasser Benlatreche,J12 · amarilla · FFCV
+12,C.F. Torre Levante 'A',87,amarilla,Keith Chan Hong Tao,J12 · amarilla · FFCV
+12,C.D. Acero 'A',37,amarilla,Jorge Lopez Vila,J12 · amarilla · FFCV
+12,C.D. Acero 'A',40,amarilla,Aaron Madrid Garcia,J12 · amarilla · FFCV
+12,C.D. Acero 'A',46,amarilla,Carlos Bracho Trujillo,J12 · amarilla · FFCV
+12,C.F. Històrics de València 'A',82,amarilla,MARCOS GIMENEZ AMARO,J12 · amarilla · FFCV
+12,C.F. Històrics de València 'A',90,amarilla,RAMOS MARC DE FEZ,J12 · amarilla · FFCV
+12,Primer Toque C.F. 'A',32,amarilla,Núñez,J12 · amarilla · FFCV
+12,Primer Toque C.F. 'A',34,amarilla,Jordi,J12 · amarilla · FFCV
+12,Primer Toque C.F. 'A',40,amarilla,Ian,J12 · amarilla · FFCV
+12,Primer Toque C.F. 'A',50,amarilla,Sebas,J12 · amarilla · FFCV
+12,Patacona C.F. 'B',54,amarilla,Dennys Garcia Lopez,J12 · amarilla · FFCV
+12,Patacona C.F. 'B',69,amarilla,Lucas Ferrandis Paredes,J12 · amarilla · FFCV
+12,Manises C.F. 'A',49,amarilla,Isidro Fernandez Monedero,J12 · amarilla · FFCV
+12,Paterna C.F. 'A',61,amarilla,Adrian Navarro Ortega,J12 · amarilla · FFCV
+12,Paterna C.F. 'A',69,amarilla,Adrian Jimenez Arranz,J12 · amarilla · FFCV
+12,Paterna C.F. 'A',85,amarilla,Jose Leroi Fernandez Guillem,J12 · amarilla · FFCV
+12,Paterna C.F. 'A',87,doble_amarilla,Jose Leroi Fernandez Guillem,J12 · doble amarilla (expulsión) · FFCV

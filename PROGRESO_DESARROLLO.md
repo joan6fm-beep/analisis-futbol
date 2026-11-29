@@ -8,7 +8,7 @@ Antes de publicar: `python futbol_streamlit/validar_datos.py` y `python tests/sm
 ## Hecho
 - Sistema de diseño oscuro (`ui_theme.py`), Plotly, portada con fotos completas.
 - Equipo 360: tres niveles (resumen del partido, áreas, análisis avanzado) + temporada; datos Veo J2/J3/J5/J7.
-- Rivales y Resumen de liga con J11 completa (8 de 8 partidos, 21-22/11, vídeo FFCV del 22/11); J8–J10 completas;
+- Rivales y Resumen de liga con J12 completa (8 de 8 partidos, 28-29/11, vídeo FFCV del 29/11); J8–J11 completas;
   porteros con atribución de goles por minutos.
 - **Infantil D** (bloque completo, noviembre 2026):
   - Navegación propia: Inicio · Muro · Calendario · Resultados · Minutos · Seguimiento.
@@ -65,6 +65,12 @@ Antes de publicar: `python futbol_streamlit/validar_datos.py` y `python tests/sm
   Històrics 2–1 Torre Levante (11/11). Pendiente Burriana–Massamagrell (18/11, 20:00): ambos con 1 PJ menos.
   Clasificaciones J6–J10 recalculadas con los resultados (J6–J7 sustituyen a las de la versión base; prueba ajustada con permiso).
   Tarjeta «J. A» (Manises, 48') sin jugador identificable: no registrada.
+- J12 Juvenil A (vídeo FFCV 29/11): Patacona B 4–2 Primer Toque (Mois 83' y 89'), Villarreal C 4–0 Canet, Salgui 3–1 Alboraya B,
+  Burriana 0–3 Bétera, Inter SJ B 1–2 Massamagrell, Cracks 2–2 Torre Levante, Històrics 0–3 Acero, Paterna 0–0 Manises.
+  Penalti (icono de penalti): D. Garcia 41' (Patacona B, marcado, portero Jordi). Expulsión: J. Leroi (Paterna, doble amarilla 87').
+  Dorsal 17 del Primer Toque = «Cristofer» (Cristofer Hugo Alves Vasconcelos, nuevo; confirmar nombre corto con el usuario).
+  Tarjetas a técnicos (H. Moreno, I. Garcia) no registradas. Empate a 19 pts Paterna–Salgui (DG igual) ordenado por goles a favor.
+  Sin enlaces de vídeo de J12 todavía.
 - J11 Juvenil A (vídeo FFCV 22/11): Primer Toque 1–3 Paterna (Sebas 36'; dorsal 28 = Eli), Canet 2–3 Salgui,
   Manises 2–4 Villarreal C, Massamagrell 1–2 Patacona B, Torre Levante 1–1 Inter SJ B, Acero 2–4 Burriana,
   Bétera 2–2 Cracks (48' gol en propia de A. Alfonso), Alboraya B 1–2 Històrics. Penaltis (icono de penalti, todos marcados):
