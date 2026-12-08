@@ -62,7 +62,8 @@ Antes de publicar: `python futbol_streamlit/validar_datos.py` y `python tests/sm
   (a favor, gol) y J3 H. Perez 35' (Salgui, en contra, gol). Rivales y PDF muestran a favor (verde) / en contra (rojo) con rival,
   lanzador, resultado, portero (titular en el campo según minutos) y vídeo de la jornada. Dirección de tiro/portero: no consta.
 - J6 Juvenil A: aplazados cargados (vídeo FFCV 17/11): Alboraya B 0–1 Manises (4/11), Paterna 1–2 Patacona B (11/11),
-  Històrics 2–1 Torre Levante (11/11). Pendiente Burriana–Massamagrell (18/11, 20:00): ambos con 1 PJ menos.
+  Històrics 2–1 Torre Levante (11/11). Burriana 2–1 Massamagrell (18/11, vídeo FFCV 08/12): G. Gimenez 62', A. Sanfelix 65', P. Cabrera 86' (sin penaltis);
+  roja S. Peco (Massamagrell, 90'); amarilla al delegado A. Orea no registrada. Clasificaciones J6–J12 recalculadas: todos con 12 PJ.
   Clasificaciones J6–J10 recalculadas con los resultados (J6–J7 sustituyen a las de la versión base; prueba ajustada con permiso).
   Tarjeta «J. A» (Manises, 48') sin jugador identificable: no registrada.
 - J12 Juvenil A (vídeo FFCV 29/11): Patacona B 4–2 Primer Toque (Mois 83' y 89'), Villarreal C 4–0 Canet, Salgui 3–1 Alboraya B,

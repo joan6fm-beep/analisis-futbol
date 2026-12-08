@@ -319,11 +319,12 @@ def test_datos_liga():
     g9 = ev[(ev.jornada == 9) & (ev.equipo == A.TEAM) & (ev.tipo == "gol")]
     check(sorted(g9.jugador) == ["Mois", "Pedro"] and int(g9[g9.jugador == "Pedro"].minuto.iloc[0]) == 90,
           f"J9: goles del Primer Toque = Mois 20' y Pedro 90' ({g9.jugador.tolist()})")
-    # J6 aplazados (vídeo FFCV 17/11/2026): 7 de 8 jugados; Burriana–Massamagrell pendiente (18/11)
+    # J6 aplazados (vídeos FFCV 17/11 y 08/12/2026): 8/8 jugados; Burriana 2–1 Massamagrell (18/11)
     p6, e6, miss6 = A.jornada_status(part, 6)
-    check(p6 == 7 and sorted(miss6) == ["Ath. Massamagrell C.F. 'A'", "C.F. At. Burriana - Salesianos 'A'"]
+    _bm = part[(part.jornada == 6) & (part.local == "C.F. At. Burriana - Salesianos 'A'") & (part.visitante == "Ath. Massamagrell C.F. 'A'")]
+    check(p6 == 8 and not miss6 and len(_bm) == 1 and (_bm.goles_local.iloc[0], _bm.goles_visitante.iloc[0]) == (2, 1)
           and not (_dup.jornada == 6).any() and not [b for b in bad if b.startswith("J6")],
-          f"J6: 7/8 partidos (pendiente Burriana–Massamagrell) y goles = resultado ({p6}, {miss6})")
+          f"J6: 8/8 partidos (Burriana 2–1 Massamagrell) y goles = resultado ({p6}, {miss6})")
     # J10 (vídeo FFCV 17/11/2026): completa, sin duplicados, goles = resultado, 11 titulares, clasificación
     m10 = mn[mn.jornada == 10]
     check(not (_dup.jornada == 10).any() and not [b for b in bad if b.startswith("J10")], "J10: un registro por jugador y goles = resultado")
@@ -382,7 +383,7 @@ def test_datos_liga():
         o = pd.read_csv(io.BytesIO(old)).astype(str); n = pd.read_csv(D / f"{f}.csv").astype(str)
         o = o[[c for c in o.columns if c in n.columns]]
         if f == "clasificacion_liga":
-            # J6–J7 recalculadas al incorporar los aplazados de J6 (autorizado por el usuario, 17/11/2026):
+            # J6–J7 recalculadas al incorporar los aplazados de J6 (autorizado por el usuario, 17/11 y 08/12/2026):
             # cada equipo sigue en su jornada y fecha; sus valores los valida «Clasificación coincide con los resultados».
             rec = o.jornada.isin(["6", "7"]); k = ["jornada", "fecha", "equipo"]
             miss = len(o[rec][k].merge(n[k].drop_duplicates(), how="left", indicator=True).query("_merge == 'left_only'"))
